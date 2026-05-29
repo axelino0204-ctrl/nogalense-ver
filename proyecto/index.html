@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nogales, Veracruz</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family: Arial, sans-serif;
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.5),
+      rgba(0,0,0,0.5)),
+      url('nogales 2.jpg');
+
+      background-size:cover;
+      background-position:center;
+      background-attachment:fixed;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:70px;
+      margin-bottom:20px;
+      animation:fade 2s;
+    }
+
+    .hero p{
+      font-size:24px;
+      max-width:700px;
+      margin:auto;
+      animation:fade 3s;
+    }
+
+    nav{
+      position:fixed;
+      width:100%;
+      top:0;
+      background:rgba(0,0,0,0.7);
+      padding:15px;
+      text-align:center;
+      z-index:1000;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#7dd3fc;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:42px;
+      color:#0f172a;
+    }
+
+    .info{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    .info img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .info p{
+      font-size:20px;
+      line-height:1.8;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+      color:#0369a1;
+    }
+
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    @keyframes fade{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @media(max-width:900px){
+
+      .hero h1{
+        font-size:45px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      .info{
+        grid-template-columns:1fr;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#laguna">La Laguna</a>
+    <a href="#lugares">Lugares</a>
+  </nav>
+
+  <header>
+
+    <div class="hero">
+
+      <div>
+        <h1>Nogales, Veracruz</h1>
+
+        <p>
+          Un rincón natural lleno de historia, cultura y belleza en el estado de Veracruz.
+        </p>
+      </div>
+
+    </div>
+
+  </header>
+
+  <section id="historia">
+
+    <h2>Historia de Nogales</h2>
+
+    <div class="info">
+
+      <img src="nogales.jpg"> 
+      <p>
+        Nogales es un municipio ubicado en la región montañosa central del estado de Veracruz.
+        Es conocido por sus paisajes naturales, clima agradable y la riqueza cultural de sus habitantes.
+        A lo largo de los años, se ha convertido en un sitio importante para el turismo regional gracias
+        a sus atractivos naturales y su famosa laguna.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section id="laguna" style="background:#e0f2fe;">
+
+    <h2>La Laguna de Nogales</h2>
+
+    <div class="info">
+
+      <p>
+        La laguna es uno de los principales atractivos turísticos de Nogales.
+        Sus aguas cristalinas y áreas recreativas permiten a los visitantes disfrutar
+        de actividades familiares, caminatas y momentos de relajación rodeados de naturaleza.
+      </p>
+
+      <img src="nogales 3.jpg">
+
+    </div>
+
+  </section>
+
+  <section id="lugares">
+
+    <h2>Lugares Destacados</h2>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>Áreas Naturales</h3>
+
+          <p>
+            Espacios verdes ideales para disfrutar del paisaje y la tranquilidad.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>Turismo Familiar</h3>
+
+          <p>
+            Un ambiente perfecto para convivir y disfrutar en familia.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="card-content">
+          <h3>Cultura Regional</h3>
+
+          <p>
+            Tradiciones y costumbres que representan la esencia veracruzana.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <p>
+      Proyecto escolar sobre Nogales, Veracruz © 2026
+    </p>
+
+  </footer>
+
+</body>
+</html>
